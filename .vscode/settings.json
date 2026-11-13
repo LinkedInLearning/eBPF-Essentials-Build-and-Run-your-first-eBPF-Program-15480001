@@ -17,9 +17,5 @@
   "terminal.integrated.fontSize": 18,
   "workbench.colorTheme": "LinkedIn Learning Dark",
   "workbench.fontAliasing": "antialiased",
-  "workbench.statusBar.visible": true,
-  "liveServer.settings.root": "/docs",
-  "prettier.enable": true,
-  "eslint.alwaysShowStatus": false,
-  "liveServer.settings.donotVerifyTags": true
+  "workbench.statusBar.visible": true
 }

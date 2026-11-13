@@ -1,4 +1,11 @@
 {
+  "name": "eBPF Essentials",
+  "image": "mcr.microsoft.com/devcontainers/base:trixie",
+  // Privileged so learners can load eBPF programs into the host kernel.
+  "privileged": true,
+  "hostRequirements": {
+    "cpus": 2
+  },
   "customizations": {
     "codespaces": {
       "openFiles": [
@@ -6,24 +13,19 @@
       ]
     },
     "vscode": {
-      // Set *default* container specific settings.json values on container create.
       "settings": {
-        "terminal.integrated.shell.linux": "/bin/bash"
+        "terminal.integrated.defaultProfile.linux": "bash"
       },
-      // Add the IDs of extensions you want installed when the container is created.
       "extensions": [
         "linkedinlearning.linkedinlearning-vscode-theme",
-        "esbenp.prettier-vscode",
-        "dbaeumer.vscode-eslint",
-        "ritwickdey.LiveServer",
-        "stylelint.vscode-stylelint"
-        // Additional Extensions Here
+        "ms-vscode.cpptools"
       ]
     }
   },
-  // Update welcome text and set terminal prompt to '$ '
+  // Set the terminal prompt to '$ ' for clean on-screen recording.
   "onCreateCommand": "echo PS1='\"$ \"' >> ~/.bashrc",
-  // Pull all branches
-  "postAttachCommand": "git pull --all"
+  "postCreateCommand": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y clang llvm libbpf-dev linux-libc-dev bpftool bpftrace iproute2 iputils-ping",
+  // bpftrace and bpftool need tracefs, debugfs and bpffs, which aren't mounted after a restart.
+  "postStartCommand": "bash scripts/mount-kernel-fs.sh"
 }
 // DevContainer Reference: https://code.visualstudio.com/docs/remote/devcontainerjson-reference
