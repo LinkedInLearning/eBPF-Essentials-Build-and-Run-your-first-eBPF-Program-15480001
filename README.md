@@ -9,13 +9,13 @@ This is the repository for the LinkedIn Learning course `eBPF Essentials: Build 
 
 # Learning objectives
 
-Explain what eBPF is and why the limits of kernel modules and slow kernel development made it necessary.
-Explain why eBPF is described as the future of networking, and how it supports networking and security for multi-tenant clusters. 
-Describe the observability, networking, load-balancing, and runtime-security gains eBPF delivers, supported with data.
-Describe how eBPF programs attach to kernel hooks and run on events, and identify the main program types and their attachment points.
-Explain how eBPF maps share state between the kernel and user space.
-Explain how the verifier keeps eBPF programs safe to run, and describe the role of helpers and JIT compilation.
-Prepare an eBPF development environment, write a simple eBPF program, and build, run, and interpret its output.
+- Explain what eBPF is and why the limits of kernel modules and slow kernel development made it necessary.
+- Explain why eBPF is described as the future of networking, and how it supports networking and security for multi-tenant clusters. 
+- Describe the observability, networking, load-balancing, and runtime-security gains eBPF delivers, supported with data.
+- Describe how eBPF programs attach to kernel hooks and run on events, and identify the main program types and their attachment points.
+- Explain how eBPF maps share state between the kernel and user space.
+- Explain how the verifier keeps eBPF programs safe to run, and describe the role of helpers and JIT compilation.
+- Prepare an eBPF development environment, write a simple eBPF program, and build, run, and interpret its output.
 
 ## About these exercise files
 
