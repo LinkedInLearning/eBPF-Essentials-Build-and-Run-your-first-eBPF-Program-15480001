@@ -421,6 +421,8 @@ Then run `./scripts/mount-kernel-fs.sh` before you start.
 
 Nico Vibert is a Principal Engineer at Isovalent, Cisco, specialising in Kubernetes networking and Cilium. </p><p>At Isovalent, part of Cisco, Nico helps organisations design, operate, and understand Kubernetes networking at scale, bridging network engineering and cloud native platforms. He led the development of two CNCF Kubernetes networking certifications: the Cilium Certified Associate (CCA) and the Certified Kubernetes Network Engineer (CKNE). He is the author or co-author of several books, including <i>Cilium Up and Running</i> (O'Reilly), with a CKNE study guide due in 2027. A regular speaker at KubeCon and Cisco Live, he has been named a Distinguished Speaker multiple times. Earlier in his career he worked as a network engineer and architect, holding the CCIE Routing and Switching certification. </p>
 
+Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learning/instructors/nico-vibert?u=104).
+
 [0]: # (Replace these placeholder URLs with actual course URLs)
 
 [lil-course-url]: https://www.linkedin.com/learning/ebpf-essentials-build-and-run-your-first-ebpf-program
