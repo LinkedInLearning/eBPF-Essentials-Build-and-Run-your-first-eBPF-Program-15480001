@@ -1,11 +1,11 @@
 # eBPF Essentials: Build and Run your first eBPF Program
 This is the repository for the LinkedIn Learning course `eBPF Essentials: Build and Run your first eBPF Program`. The full course is available from [LinkedIn Learning][lil-course-url].
 
+![course-name-alt-text][lil-thumbnail-url]
+
 ## Course description
 <p>eBPF* has quietly become the foundation of modern infrastructure. In this course, principal engineer Nico Vibert explains what eBPF is, why the limits of kernel modules made it necessary, and why developers, network engineers, and platform engineers are all treating it as a skill worth having. Learn how eBPF actually works programs, hooks, and events. Learn about program types and where they attach. Examine maps that share data with user space. Explore the verifier that keeps it all safe to run plus what it delivers in practice for observability, networking performance, and runtime security. Follow along to write, build, load, and run your first eBPF program, using an optional cloud-based environment so you don't need a local kernel setup. </p><p>
 *Note: Originally meant "extended Berkeley Packet Filter" </p>
-
-![course-name-alt-text][lil-thumbnail-url]
 
 ## About these exercise files
 
