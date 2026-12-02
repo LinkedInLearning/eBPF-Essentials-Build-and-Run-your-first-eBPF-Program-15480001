@@ -420,5 +420,5 @@ Then run `./scripts/mount-kernel-fs.sh` before you start.
 [0]: # (Replace these placeholder URLs with actual course URLs)
 
 [lil-course-url]: https://www.linkedin.com/learning/ebpf-essentials-build-and-run-your-first-ebpf-program
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQG0eDHsyOSqTA/learning-public-crop_675_1200/B4EZVdqqdwHUAY-/0/1741033220778?e=2147483647&v=beta&t=FxUDo6FA8W8CiFROwqfZKL_mzQhYx9loYLfjN-LNjgA
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4D0DAQEpsnOn2-6fMQ/learning-public-crop_675_1200/B4DaIuudNPJkAY-/0/1796080261245?e=2147483647&v=beta&t=fozTO05QAtX3L5PssJ-L6XPw-3hpFfzaRyaprceEEM4
 
